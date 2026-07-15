@@ -1,0 +1,96 @@
+{
+  "setup_complete": true,
+  "house_curve": "config/target_curve.txt",
+  "system_target_level_db": 71.0,
+  "smoothing_fraction": 6,
+  "channels": {
+    "CH1": {
+      "highpass_hz": 500.0,
+      "lowpass_hz": 0.0,
+      "filter_type": "Linkwitz-Riley",
+      "slope_db_oct": 24,
+      "eq_min_hz": 500.0,
+      "eq_max_hz": 20000.0,
+      "rew_target_level_db": 75.21,
+      "target_adjustment_db": 0.0,
+      "verified_boost_centers_hz": []
+    },
+    "CH2": {
+      "highpass_hz": 500.0,
+      "lowpass_hz": 0.0,
+      "filter_type": "Linkwitz-Riley",
+      "slope_db_oct": 24,
+      "eq_min_hz": 500.0,
+      "eq_max_hz": 20000.0,
+      "rew_target_level_db": 71.44,
+      "target_adjustment_db": 0.0,
+      "verified_boost_centers_hz": []
+    },
+    "CH3": {
+      "highpass_hz": 100.0,
+      "lowpass_hz": 0.0,
+      "filter_type": "Linkwitz-Riley",
+      "slope_db_oct": 24,
+      "eq_min_hz": 100.0,
+      "eq_max_hz": 20000.0,
+      "rew_target_level_db": 89.25,
+      "target_adjustment_db": 0.0,
+      "verified_boost_centers_hz": []
+    },
+    "CH4": {
+      "highpass_hz": 100.0,
+      "lowpass_hz": 0.0,
+      "filter_type": "Linkwitz-Riley",
+      "slope_db_oct": 24,
+      "eq_min_hz": 100.0,
+      "eq_max_hz": 20000.0,
+      "rew_target_level_db": 87.52,
+      "target_adjustment_db": 0.0,
+      "verified_boost_centers_hz": []
+    },
+    "CH5": {
+      "highpass_hz": 100.0,
+      "lowpass_hz": 3000.0,
+      "filter_type": "Linkwitz-Riley",
+      "slope_db_oct": 24,
+      "eq_min_hz": 100.0,
+      "eq_max_hz": 3000.0,
+      "rew_target_level_db": 80.79,
+      "target_adjustment_db": 0.0,
+      "verified_boost_centers_hz": []
+    },
+    "CH6": {
+      "highpass_hz": 100.0,
+      "lowpass_hz": 3000.0,
+      "filter_type": "Linkwitz-Riley",
+      "slope_db_oct": 24,
+      "eq_min_hz": 100.0,
+      "eq_max_hz": 3000.0,
+      "rew_target_level_db": 78.77,
+      "target_adjustment_db": 0.0,
+      "verified_boost_centers_hz": []
+    },
+    "CH7": {
+      "highpass_hz": 20.0,
+      "lowpass_hz": 100.0,
+      "filter_type": "Linkwitz-Riley",
+      "slope_db_oct": 24,
+      "eq_min_hz": 20.0,
+      "eq_max_hz": 100.0,
+      "rew_target_level_db": 92.4,
+      "target_adjustment_db": 0.0,
+      "verified_boost_centers_hz": []
+    },
+    "CH8": {
+      "highpass_hz": 20.0,
+      "lowpass_hz": 100.0,
+      "filter_type": "Linkwitz-Riley",
+      "slope_db_oct": 24,
+      "eq_min_hz": 20.0,
+      "eq_max_hz": 100.0,
+      "rew_target_level_db": 93.03,
+      "target_adjustment_db": 0.0,
+      "verified_boost_centers_hz": []
+    }
+  }
+}

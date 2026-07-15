@@ -1,0 +1,84 @@
+{
+  "name": "Configurable active car audio system",
+  "measurement_method": "usb_mic_sweeps",
+  "channels": {
+    "CH1": {
+      "label": "FL Mid-Hi",
+      "role": "mid_hi",
+      "enabled": true
+    },
+    "CH2": {
+      "label": "FR Mid-Hi",
+      "role": "mid_hi",
+      "enabled": true
+    },
+    "CH3": {
+      "label": "FL MidBass",
+      "role": "midbass",
+      "enabled": true
+    },
+    "CH4": {
+      "label": "FR MidBass",
+      "role": "midbass",
+      "enabled": true
+    },
+    "CH5": {
+      "label": "RL Woofer",
+      "role": "woofer",
+      "enabled": true
+    },
+    "CH6": {
+      "label": "RR Woofer",
+      "role": "woofer",
+      "enabled": true
+    },
+    "CH7": {
+      "label": "R Sub",
+      "role": "sub",
+      "enabled": true
+    },
+    "CH8": {
+      "label": "L Sub",
+      "role": "sub",
+      "enabled": true
+    },
+    "CH9": {
+      "label": "Unused",
+      "role": "unused",
+      "enabled": false
+    },
+    "CH10": {
+      "label": "Unused",
+      "role": "unused",
+      "enabled": false
+    }
+  },
+  "pairs": [
+    [
+      "CH1",
+      "CH2"
+    ],
+    [
+      "CH3",
+      "CH4"
+    ],
+    [
+      "CH5",
+      "CH6"
+    ],
+    [
+      "CH7",
+      "CH8"
+    ]
+  ],
+  "sub_main_pairs": [
+    [
+      "CH7",
+      "CH4"
+    ],
+    [
+      "CH8",
+      "CH3"
+    ]
+  ]
+}

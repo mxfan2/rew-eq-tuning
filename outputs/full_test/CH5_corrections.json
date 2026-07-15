@@ -1,0 +1,62 @@
+{
+  "measurement_name": "CH5_RL_Woofer",
+  "measurement_id": "6724559a-030d-4476-8987-05106b292029",
+  "channel": "CH5",
+  "status": "needs_adjustment",
+  "rms_error_db": 6.87,
+  "peak_error_db": 28.53,
+  "filters": [
+    {
+      "channel": "CH5",
+      "number": 1,
+      "frequency_hz": 148.3,
+      "q": 0.99,
+      "gain_db": -3.0,
+      "reason": "Cut peak 19.1 dB above target near 148 Hz"
+    },
+    {
+      "channel": "CH5",
+      "number": 2,
+      "frequency_hz": 452.6,
+      "q": 2.35,
+      "gain_db": -3.0,
+      "reason": "Cut peak 12.9 dB above target near 453 Hz"
+    },
+    {
+      "channel": "CH5",
+      "number": 3,
+      "frequency_hz": 337.3,
+      "q": 3.0,
+      "gain_db": -3.0,
+      "reason": "Cut peak 12.2 dB above target near 337 Hz"
+    },
+    {
+      "channel": "CH5",
+      "number": 4,
+      "frequency_hz": 1361.9,
+      "q": 3.0,
+      "gain_db": -3.0,
+      "reason": "Cut peak 7.1 dB above target near 1362 Hz"
+    },
+    {
+      "channel": "CH5",
+      "number": 5,
+      "frequency_hz": 915.5,
+      "q": 3.0,
+      "gain_db": -3.0,
+      "reason": "Cut peak 6.7 dB above target near 916 Hz"
+    },
+    {
+      "channel": "CH5",
+      "number": 6,
+      "frequency_hz": 676.8,
+      "q": 3.0,
+      "gain_db": -3.0,
+      "reason": "Cut peak 5.8 dB above target near 677 Hz"
+    }
+  ],
+  "delays": [],
+  "warnings": [
+    "Boosts are disabled by default; dips are reported but not auto-corrected."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "measurement_name": "CH7_R_SUB",
+  "measurement_id": "badafdbc-dd48-406a-988b-46045fd5e60b",
+  "channel": "CH7",
+  "status": "needs_adjustment",
+  "rms_error_db": 6.61,
+  "peak_error_db": 20.16,
+  "filters": [
+    {
+      "channel": "CH7",
+      "number": 1,
+      "frequency_hz": 63.7,
+      "q": 3.0,
+      "gain_db": -3.0,
+      "reason": "Cut peak 11.4 dB above target near 64 Hz"
+    },
+    {
+      "channel": "CH7",
+      "number": 2,
+      "frequency_hz": 36.6,
+      "q": 3.0,
+      "gain_db": -3.0,
+      "reason": "Cut peak 9.3 dB above target near 37 Hz"
+    }
+  ],
+  "delays": [],
+  "warnings": [
+    "Boosts are disabled by default; dips are reported but not auto-corrected."
+  ]
+}

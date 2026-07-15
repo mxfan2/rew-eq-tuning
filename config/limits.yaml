@@ -1,0 +1,27 @@
+{
+  "analysis": {
+    "start_hz": 20,
+    "end_hz": 20000,
+    "target_tolerance_db": 2.0,
+    "max_iterations": 5
+  },
+  "peq": {
+    "max_filters_per_iteration": 10,
+    "max_cut_db": 6.0,
+    "max_boost_db": 6.0,
+    "max_gain_step_db": 3.0,
+    "min_q": 0.4,
+    "max_q": 8.0,
+    "max_boost_q": 4.0,
+    "min_boost_octaves": 0.1667
+  },
+  "delay": {
+    "max_delay_ms": 20.0,
+    "max_step_ms": 1.0,
+    "large_change_confirm_ms": 0.5
+  },
+  "safety": {
+    "require_confirmation_for_polarity": true,
+    "require_confirmation_for_crossover": true
+  }
+}

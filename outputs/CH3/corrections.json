@@ -1,0 +1,114 @@
+{
+  "measurement_name": "CH3_FL_MidBass",
+  "measurement_id": "6225b105-6c54-4cbd-8df2-f198b8d245e4",
+  "channel": "CH3",
+  "status": "needs_eq",
+  "rms_error_db": 5.05,
+  "peak_error_db": 15.11,
+  "filters": [
+    {
+      "channel": "CH3",
+      "number": 1,
+      "frequency_hz": 347.4,
+      "q": 2.34,
+      "gain_db": -3.0,
+      "reason": "Cut smoothed peak 15.1 dB above the channel target"
+    },
+    {
+      "channel": "CH3",
+      "number": 2,
+      "frequency_hz": 4411.7,
+      "q": 2.87,
+      "gain_db": -3.0,
+      "reason": "Cut smoothed peak 9.9 dB above the channel target"
+    },
+    {
+      "channel": "CH3",
+      "number": 3,
+      "frequency_hz": 1274.3,
+      "q": 4.59,
+      "gain_db": -3.0,
+      "reason": "Cut smoothed peak 6.2 dB above the channel target"
+    },
+    {
+      "channel": "CH3",
+      "number": 4,
+      "frequency_hz": 5721.2,
+      "q": 8.0,
+      "gain_db": -3.0,
+      "reason": "Cut smoothed peak 4.6 dB above the channel target"
+    },
+    {
+      "channel": "CH3",
+      "number": 5,
+      "frequency_hz": 463.7,
+      "q": 8.0,
+      "gain_db": -3.0,
+      "reason": "Cut smoothed peak 3.8 dB above the channel target"
+    },
+    {
+      "channel": "CH3",
+      "number": 6,
+      "frequency_hz": 3119.5,
+      "q": 8.0,
+      "gain_db": -3.0,
+      "reason": "Cut smoothed peak 3.2 dB above the channel target"
+    },
+    {
+      "channel": "CH3",
+      "number": 7,
+      "frequency_hz": 1652.5,
+      "q": 8.0,
+      "gain_db": -3.0,
+      "reason": "Cut smoothed peak 3.2 dB above the channel target"
+    },
+    {
+      "channel": "CH3",
+      "number": 8,
+      "frequency_hz": 6803.7,
+      "q": 8.0,
+      "gain_db": -2.26,
+      "reason": "Cut smoothed peak 2.3 dB above the channel target"
+    },
+    {
+      "channel": "CH3",
+      "number": 9,
+      "frequency_hz": 584.3,
+      "q": 8.0,
+      "gain_db": -2.24,
+      "reason": "Cut smoothed peak 2.2 dB above the channel target"
+    }
+  ],
+  "delays": [],
+  "warnings": [
+    "Broad boost candidates are excluded from DSP entry until you test them and mark boosts verified."
+  ],
+  "candidate_boosts": [
+    {
+      "channel": "CH3",
+      "number": 10,
+      "frequency_hz": 875.4,
+      "q": 3.18,
+      "gain_db": 3.0,
+      "reason": "Broad dip 9.9 dB below target; verify it responds before boosting"
+    },
+    {
+      "channel": "CH3",
+      "number": 11,
+      "frequency_hz": 173.7,
+      "q": 1.6,
+      "gain_db": 3.0,
+      "reason": "Broad dip 7.7 dB below target; verify it responds before boosting"
+    }
+  ],
+  "analysis_details": {
+    "smoothing": "1/6 octave",
+    "eq_min_hz": 100.0,
+    "eq_max_hz": 20000.0,
+    "target_level_db": 89.25,
+    "highpass_hz": 100.0,
+    "lowpass_hz": 0.0,
+    "filter_type": "Linkwitz-Riley",
+    "slope_db_oct": 24
+  }
+}

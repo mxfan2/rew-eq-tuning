@@ -1,0 +1,4 @@
+type,channel,number,frequency_hz,q,gain_db,delay_ms,reason
+peq,CH6,1,159.3,1.68,-3.0,,Cut smoothed peak 19.9 dB above the channel target
+peq,CH6,2,283.8,1.31,-3.0,,Cut smoothed peak 6.8 dB above the channel target
+peq,CH6,3,225.3,6.82,-3.0,,Cut smoothed peak 5.6 dB above the channel target

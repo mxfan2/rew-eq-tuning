@@ -1,0 +1,22 @@
+{
+  "measurement_name": "CH8_L_SUB",
+  "measurement_id": "10dcb53d-2fea-4881-83a7-080654c08a4b",
+  "channel": "CH8",
+  "status": "needs_adjustment",
+  "rms_error_db": 6.73,
+  "peak_error_db": 17.99,
+  "filters": [
+    {
+      "channel": "CH8",
+      "number": 1,
+      "frequency_hz": 61.5,
+      "q": 1.71,
+      "gain_db": -3.0,
+      "reason": "Cut peak 13.8 dB above target near 62 Hz"
+    }
+  ],
+  "delays": [],
+  "warnings": [
+    "Boosts are disabled by default; dips are reported but not auto-corrected."
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "autohotkey_exe": "",
+  "coordinate_mode": "screen",
+  "screen_size_reference": {
+    "width": 2560,
+    "height": 1440
+  },
+  "window": {
+    "title_contains": "DSP C III",
+    "process_name": "DSP C III"
+  },
+  "connection": {
+    "button_x": 2455,
+    "button_y": 91
+  },
+  "peq_grid": {
+    "mode_button_x": 110,
+    "mode_button_y": 617,
+    "first_x": 909,
+    "column_step": 66,
+    "fc_y": 682,
+    "q_y": 733,
+    "gain_y": 771,
+    "enter_advances": true
+  },
+  "channels": {
+    "CH1": {
+      "label": "FL Mid-Hi",
+      "role": "mid_hi",
+      "enabled": true,
+      "button_x": 1015,
+      "button_y": 846,
+      "delay_x": 1021,
+      "delay_y": 971
+    },
+    "CH2": {
+      "label": "FR Mid-Hi",
+      "role": "mid_hi",
+      "enabled": true,
+      "button_x": 1115,
+      "button_y": 836,
+      "delay_x": 1116,
+      "delay_y": 970
+    },
+    "CH3": {
+      "label": "FL MidBass",
+      "role": "midbass",
+      "enabled": true,
+      "button_x": 1201,
+      "button_y": 842,
+      "delay_x": 1215,
+      "delay_y": 974
+    },
+    "CH4": {
+      "label": "FR MidBass",
+      "role": "midbass",
+      "enabled": true,
+      "button_x": 1308,
+      "button_y": 837,
+      "delay_x": 1311,
+      "delay_y": 973
+    },
+    "CH5": {
+      "label": "RL Woofer",
+      "role": "woofer",
+      "enabled": true,
+      "button_x": 1391,
+      "button_y": 842,
+      "delay_x": 1406,
+      "delay_y": 973
+    },
+    "CH6": {
+      "label": "RR Woofer",
+      "role": "woofer",
+      "enabled": true,
+      "button_x": 1485,
+      "button_y": 843,
+      "delay_x": 1497,
+      "delay_y": 971
+    },
+    "CH7": {
+      "label": "R Sub",
+      "role": "sub",
+      "enabled": true,
+      "button_x": 1588,
+      "button_y": 840,
+      "delay_x": 1605,
+      "delay_y": 974
+    },
+    "CH8": {
+      "label": "L Sub",
+      "role": "sub",
+      "enabled": true,
+      "button_x": 1684,
+      "button_y": 845,
+      "delay_x": 1690,
+      "delay_y": 973
+    },
+    "CH9": {
+      "label": "Unused",
+      "role": "unused",
+      "enabled": false,
+      "button_x": 2288,
+      "button_y": 1018,
+      "delay_x": 2289,
+      "delay_y": 1290
+    },
+    "CH10": {
+      "label": "Unused",
+      "role": "unused",
+      "enabled": false,
+      "button_x": 2455,
+      "button_y": 1023,
+      "delay_x": 2483,
+      "delay_y": 1291
+    }
+  }
+}

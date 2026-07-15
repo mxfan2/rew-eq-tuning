@@ -1,0 +1,60 @@
+{
+  "measurement_name": "delay_alignment",
+  "measurement_id": "multiple",
+  "channel": "CH1",
+  "status": "needs_adjustment",
+  "rms_error_db": 0.0,
+  "peak_error_db": 0.0,
+  "filters": [],
+  "delays": [
+    {
+      "channel": "CH1",
+      "delay_ms": 1.0,
+      "reason": "Align 7.31 ms measurement delay to slowest channel 40.66 ms"
+    },
+    {
+      "channel": "CH2",
+      "delay_ms": 1.0,
+      "reason": "Align 8.70 ms measurement delay to slowest channel 40.66 ms"
+    },
+    {
+      "channel": "CH3",
+      "delay_ms": 1.0,
+      "reason": "Align 7.45 ms measurement delay to slowest channel 40.66 ms"
+    },
+    {
+      "channel": "CH4",
+      "delay_ms": 1.0,
+      "reason": "Align 9.96 ms measurement delay to slowest channel 40.66 ms"
+    },
+    {
+      "channel": "CH5",
+      "delay_ms": 1.0,
+      "reason": "Align 8.25 ms measurement delay to slowest channel 40.66 ms"
+    },
+    {
+      "channel": "CH6",
+      "delay_ms": 1.0,
+      "reason": "Align 17.32 ms measurement delay to slowest channel 40.66 ms"
+    },
+    {
+      "channel": "CH7",
+      "delay_ms": 1.0,
+      "reason": "Align 30.00 ms measurement delay to slowest channel 40.66 ms"
+    },
+    {
+      "channel": "CH8",
+      "delay_ms": 0.0,
+      "reason": "Align 40.66 ms measurement delay to slowest channel 40.66 ms"
+    }
+  ],
+  "warnings": [
+    "CH1 delay change 20.00 ms exceeds per-iteration max_step_ms 1.00; writing 1.00 ms for this pass.",
+    "CH2 delay change 20.00 ms exceeds per-iteration max_step_ms 1.00; writing 1.00 ms for this pass.",
+    "CH3 delay change 20.00 ms exceeds per-iteration max_step_ms 1.00; writing 1.00 ms for this pass.",
+    "CH4 delay change 20.00 ms exceeds per-iteration max_step_ms 1.00; writing 1.00 ms for this pass.",
+    "CH5 delay change 20.00 ms exceeds per-iteration max_step_ms 1.00; writing 1.00 ms for this pass.",
+    "CH6 delay change 20.00 ms exceeds per-iteration max_step_ms 1.00; writing 1.00 ms for this pass.",
+    "CH7 delay change 10.66 ms exceeds per-iteration max_step_ms 1.00; writing 1.00 ms for this pass."
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "measurement_name": "CH6_RR_Woofer",
+  "measurement_id": "92c54016-39b0-4acf-bcfd-cc656e8457a7",
+  "channel": "CH6",
+  "status": "needs_adjustment",
+  "rms_error_db": 8.72,
+  "peak_error_db": 28.51,
+  "filters": [
+    {
+      "channel": "CH6",
+      "number": 1,
+      "frequency_hz": 163.7,
+      "q": 0.4,
+      "gain_db": -3.0,
+      "reason": "Cut peak 27.7 dB above target near 164 Hz"
+    },
+    {
+      "channel": "CH6",
+      "number": 2,
+      "frequency_hz": 1297.5,
+      "q": 3.0,
+      "gain_db": -3.0,
+      "reason": "Cut peak 6.4 dB above target near 1297 Hz"
+    },
+    {
+      "channel": "CH6",
+      "number": 3,
+      "frequency_hz": 1402.2,
+      "q": 3.0,
+      "gain_db": -3.0,
+      "reason": "Cut peak 5.4 dB above target near 1402 Hz"
+    },
+    {
+      "channel": "CH6",
+      "number": 4,
+      "frequency_hz": 1011.5,
+      "q": 3.0,
+      "gain_db": -3.0,
+      "reason": "Cut peak 4.1 dB above target near 1011 Hz"
+    },
+    {
+      "channel": "CH6",
+      "number": 5,
+      "frequency_hz": 598.4,
+      "q": 3.0,
+      "gain_db": -2.74,
+      "reason": "Cut peak 3.7 dB above target near 598 Hz"
+    },
+    {
+      "channel": "CH6",
+      "number": 6,
+      "frequency_hz": 1730.7,
+      "q": 3.0,
+      "gain_db": -1.49,
+      "reason": "Cut peak 2.5 dB above target near 1731 Hz"
+    }
+  ],
+  "delays": [],
+  "warnings": [
+    "Boosts are disabled by default; dips are reported but not auto-corrected."
+  ]
+}

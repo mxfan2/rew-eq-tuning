@@ -1,0 +1,7 @@
+type,channel,number,frequency_hz,q,gain_db,delay_ms,reason
+peq,CH4,1,5158.4,3.0,-3.0,,Cut peak 16.9 dB above target near 5158 Hz
+peq,CH4,2,1359.7,3.0,-3.0,,Cut peak 15.0 dB above target near 1360 Hz
+peq,CH4,3,4957.0,3.0,-3.0,,Cut peak 13.3 dB above target near 4957 Hz
+peq,CH4,4,6243.2,3.0,-3.0,,Cut peak 12.6 dB above target near 6243 Hz
+peq,CH4,5,8171.3,3.0,-3.0,,Cut peak 11.9 dB above target near 8171 Hz
+peq,CH4,6,6851.4,3.0,-3.0,,Cut peak 10.2 dB above target near 6851 Hz

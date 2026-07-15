@@ -1,0 +1,31 @@
+{
+  "measurement_name": "L CH8_RL_SUB Jul 15",
+  "measurement_id": "e2e0c6c4-66c7-46c1-9229-29a8463d2753",
+  "channel": "CH8",
+  "status": "needs_eq",
+  "rms_error_db": 7.82,
+  "peak_error_db": 12.65,
+  "filters": [
+    {
+      "channel": "CH8",
+      "number": 1,
+      "frequency_hz": 98.8,
+      "q": 1.26,
+      "gain_db": -3.0,
+      "reason": "Cut smoothed peak 12.7 dB above the channel target"
+    }
+  ],
+  "delays": [],
+  "warnings": [],
+  "candidate_boosts": [],
+  "analysis_details": {
+    "smoothing": "1/6 octave",
+    "eq_min_hz": 20.0,
+    "eq_max_hz": 100.0,
+    "target_level_db": 51.93,
+    "highpass_hz": 20.0,
+    "lowpass_hz": 100.0,
+    "filter_type": "Linkwitz-Riley",
+    "slope_db_oct": 24
+  }
+}

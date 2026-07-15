@@ -1,0 +1,2 @@
+type,channel,number,frequency_hz,q,gain_db,delay_ms,reason
+peq,CH8,1,61.5,1.71,-3.0,,Cut peak 13.8 dB above target near 62 Hz

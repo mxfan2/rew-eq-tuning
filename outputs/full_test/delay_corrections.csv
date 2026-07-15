@@ -1,0 +1,9 @@
+type,channel,number,frequency_hz,q,gain_db,delay_ms,reason
+delay,CH1,,,,,1.0,Align 7.31 ms measurement delay to slowest channel 40.66 ms
+delay,CH2,,,,,1.0,Align 8.70 ms measurement delay to slowest channel 40.66 ms
+delay,CH3,,,,,1.0,Align 7.45 ms measurement delay to slowest channel 40.66 ms
+delay,CH4,,,,,1.0,Align 9.96 ms measurement delay to slowest channel 40.66 ms
+delay,CH5,,,,,1.0,Align 8.25 ms measurement delay to slowest channel 40.66 ms
+delay,CH6,,,,,1.0,Align 17.32 ms measurement delay to slowest channel 40.66 ms
+delay,CH7,,,,,1.0,Align 30.00 ms measurement delay to slowest channel 40.66 ms
+delay,CH8,,,,,0.0,Align 40.66 ms measurement delay to slowest channel 40.66 ms

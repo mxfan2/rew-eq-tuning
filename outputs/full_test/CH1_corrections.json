@@ -1,0 +1,62 @@
+{
+  "measurement_name": "CH1_FL_Mid-Hi",
+  "measurement_id": "a2f31e4a-4bd6-4aad-8447-7363b3e4a2a6",
+  "channel": "CH1",
+  "status": "needs_adjustment",
+  "rms_error_db": 7.17,
+  "peak_error_db": 45.38,
+  "filters": [
+    {
+      "channel": "CH1",
+      "number": 1,
+      "frequency_hz": 14581.1,
+      "q": 3.0,
+      "gain_db": -3.0,
+      "reason": "Cut peak 12.8 dB above target near 14581 Hz"
+    },
+    {
+      "channel": "CH1",
+      "number": 2,
+      "frequency_hz": 10452.8,
+      "q": 3.0,
+      "gain_db": -3.0,
+      "reason": "Cut peak 12.3 dB above target near 10453 Hz"
+    },
+    {
+      "channel": "CH1",
+      "number": 3,
+      "frequency_hz": 19798.1,
+      "q": 3.0,
+      "gain_db": -3.0,
+      "reason": "Cut peak 12.2 dB above target near 19798 Hz"
+    },
+    {
+      "channel": "CH1",
+      "number": 4,
+      "frequency_hz": 12921.4,
+      "q": 3.0,
+      "gain_db": -3.0,
+      "reason": "Cut peak 10.4 dB above target near 12921 Hz"
+    },
+    {
+      "channel": "CH1",
+      "number": 5,
+      "frequency_hz": 17130.2,
+      "q": 3.0,
+      "gain_db": -3.0,
+      "reason": "Cut peak 10.2 dB above target near 17130 Hz"
+    },
+    {
+      "channel": "CH1",
+      "number": 6,
+      "frequency_hz": 17534.9,
+      "q": 3.0,
+      "gain_db": -3.0,
+      "reason": "Cut peak 10.1 dB above target near 17535 Hz"
+    }
+  ],
+  "delays": [],
+  "warnings": [
+    "Boosts are disabled by default; dips are reported but not auto-corrected."
+  ]
+}

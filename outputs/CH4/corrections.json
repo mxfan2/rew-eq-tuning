@@ -1,0 +1,82 @@
+{
+  "measurement_name": "CH4_FR_MidBass",
+  "measurement_id": "d2de4fa1-29f9-4aa6-ae6c-ca38898e8373",
+  "channel": "CH4",
+  "status": "needs_eq",
+  "rms_error_db": 5.93,
+  "peak_error_db": 15.62,
+  "filters": [
+    {
+      "channel": "CH4",
+      "number": 1,
+      "frequency_hz": 1389.6,
+      "q": 1.26,
+      "gain_db": -3.0,
+      "reason": "Cut smoothed peak 13.8 dB above the channel target"
+    },
+    {
+      "channel": "CH4",
+      "number": 2,
+      "frequency_hz": 5097.0,
+      "q": 1.12,
+      "gain_db": -3.0,
+      "reason": "Cut smoothed peak 11.9 dB above the channel target"
+    },
+    {
+      "channel": "CH4",
+      "number": 3,
+      "frequency_hz": 3119.5,
+      "q": 5.6,
+      "gain_db": -3.0,
+      "reason": "Cut smoothed peak 7.6 dB above the channel target"
+    },
+    {
+      "channel": "CH4",
+      "number": 4,
+      "frequency_hz": 173.7,
+      "q": 3.76,
+      "gain_db": -3.0,
+      "reason": "Cut smoothed peak 4.1 dB above the channel target"
+    },
+    {
+      "channel": "CH4",
+      "number": 5,
+      "frequency_hz": 2548.5,
+      "q": 8.0,
+      "gain_db": -2.33,
+      "reason": "Cut smoothed peak 2.3 dB above the channel target"
+    }
+  ],
+  "delays": [],
+  "warnings": [
+    "Broad boost candidates are excluded from DSP entry until you test them and mark boosts verified."
+  ],
+  "candidate_boosts": [
+    {
+      "channel": "CH4",
+      "number": 6,
+      "frequency_hz": 212.6,
+      "q": 1.39,
+      "gain_db": 3.0,
+      "reason": "Broad dip 15.6 dB below target; verify it responds before boosting"
+    },
+    {
+      "channel": "CH4",
+      "number": 7,
+      "frequency_hz": 505.7,
+      "q": 2.32,
+      "gain_db": 3.0,
+      "reason": "Broad dip 8.5 dB below target; verify it responds before boosting"
+    }
+  ],
+  "analysis_details": {
+    "smoothing": "1/6 octave",
+    "eq_min_hz": 100.0,
+    "eq_max_hz": 20000.0,
+    "target_level_db": 87.52,
+    "highpass_hz": 100.0,
+    "lowpass_hz": 0.0,
+    "filter_type": "Linkwitz-Riley",
+    "slope_db_oct": 24
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "measurement_name": "CH8_Sub",
+  "measurement_id": "badafdbc-dd48-406a-988b-46045fd5e60b",
+  "channel": "CH8",
+  "status": "needs_eq",
+  "rms_error_db": 6.36,
+  "peak_error_db": 12.73,
+  "filters": [
+    {
+      "channel": "CH8",
+      "number": 1,
+      "frequency_hz": 63.9,
+      "q": 2.46,
+      "gain_db": -3.0,
+      "reason": "Cut smoothed peak 10.8 dB above the channel target"
+    },
+    {
+      "channel": "CH8",
+      "number": 2,
+      "frequency_hz": 36.9,
+      "q": 3.78,
+      "gain_db": -3.0,
+      "reason": "Cut smoothed peak 9.1 dB above the channel target"
+    }
+  ],
+  "delays": [],
+  "warnings": [
+    "Broad boost candidates are excluded from DSP entry until you test them and mark boosts verified."
+  ],
+  "candidate_boosts": [
+    {
+      "channel": "CH8",
+      "number": 3,
+      "frequency_hz": 20.7,
+      "q": 2.07,
+      "gain_db": 3.0,
+      "reason": "Broad dip 12.7 dB below target; verify it responds before boosting"
+    }
+  ],
+  "analysis_details": {
+    "smoothing": "1/6 octave",
+    "eq_min_hz": 20.0,
+    "eq_max_hz": 100.0,
+    "target_level_db": 93.03,
+    "highpass_hz": 20.0,
+    "lowpass_hz": 100.0,
+    "filter_type": "Linkwitz-Riley",
+    "slope_db_oct": 24
+  }
+}
